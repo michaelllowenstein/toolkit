@@ -1,0 +1,25 @@
+---
+name: {{NAME}}
+description: "{{DESCRIPTION}}"
+---
+
+# {{TITLE}}
+
+{{OVERVIEW}}
+
+This skill bundles {{COUNT}} command-line utilities as self-contained bash scripts
+in `scripts/`. Run them from this skill's directory with `bash scripts/<tool>.sh`
+(or by absolute path). Every script accepts `--help`, which prints its
+description, usage and options. Read a script before running it if you are
+unsure what it does; workflows call their sibling scripts in `scripts/`.
+
+## Tools
+
+| Tool | Type | What it does |
+|------|------|--------------|
+{{TOOL_INDEX}}
+
+## Usage
+
+{{TOOL_SECTIONS}}
+{{NOTES}}

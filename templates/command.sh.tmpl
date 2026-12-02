@@ -1,0 +1,13 @@
+# shellcheck shell=bash
+# Custom tk command: `tk {{NAME}}`. Auto-loaded from $TK_HOME/commands/.
+# All helpers from lib/core.sh are available: info ok warn die, tool_names,
+# tool_path, meta, set_meta, has_tag, pick_tools, render, ...
+
+cmd_{{FN}}() {
+  case "${1:-}" in
+    -h|--help) echo "usage: tk {{NAME}} [args]"; return 0 ;;
+  esac
+  info "tk {{NAME}} called with: $*"
+  # Example: print every tool tagged 'git'
+  # for t in $(tool_names); do has_tag "$t" git && echo "$t"; done
+}
